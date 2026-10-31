@@ -79,7 +79,7 @@ local function render()
             }),
             ui.button({
                 text = "Copy",
-                glyph = "content-copy",
+                glyph = "copy",
                 flexGrow = 1,
                 controlSize = "md",
                 variant = "default",
