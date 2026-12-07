@@ -24,8 +24,8 @@ tags = ["bar", "panel", "utility", "system", "hyprland", "mangowc", "niri"]
 [[plugin]]
 id = "gloves/screenshot-actions"
 name = "Screenshot Actions"
-version = "1.4.5"
-updated_at = 1791285705
+version = "1.4.6"
+updated_at = 1796670528
 added_at = 1787670333
 author = "gloves"
 license = "MIT"
