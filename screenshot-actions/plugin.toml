@@ -1,7 +1,8 @@
 # Screenshot Actions — Region capture → menu for built-in annotation, copy, or OCR
 #
-# Usage: Press SUPER+SHIFT+S to capture a region (via Noctalia's built-in
-# screenshot tool), then choose:
+# Usage: Bind a key to Noctalia's built-in `noctalia msg screenshot-region`
+# command. The shell screenshot pipe delivers the finished capture here, then
+# choose:
 #   - Annotate (built-in annotation editor)
 #   - Copy (clipboard via wl-copy)
 #   - Find Text (OCR with inline result panel)
@@ -10,7 +11,7 @@
 
 id = "gloves/screenshot-actions"
 name = "Screenshot Actions"
-version = "1.4.5"
+version = "1.4.6"
 plugin_api = 26
 author = "gloves"
 license = "MIT"

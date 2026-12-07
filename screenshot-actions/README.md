@@ -58,11 +58,16 @@ Notes:
 
 ## Usage
 
-Start a region capture from any keybind or script:
+Capture with Noctalia's built-in screenshot IPC from any keybind or script:
 
 ```sh
-noctalia msg plugin gloves/screenshot-actions:service all capture
+noctalia msg screenshot-region
 ```
+
+With the recommended `[shell.screenshot]` pipe configured above, the built-in
+capture delivers its saved path to this plugin's action menu automatically.
+The plugin service command below remains available as a compatibility fallback
+for existing bindings.
 
 After a capture, the **actions panel** opens with a preview and three actions:
 
